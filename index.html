@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadoras: IMC, TMB e Salário Líquido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Minhas Calculadoras</h1>
+    <nav>
+      <a href="#imc">IMC</a>
+      <a href="#tmb">Taxa Metabólica Basal</a>
+      <a href="#salario">Salário Líquido</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="imc">
+      <h2>Calculadora de IMC</h2>
+      <label for="imc-peso">Peso (kg):</label>
+      <input type="number" id="imc-peso" min="0" step="any">
+
+      <label for="imc-altura">Altura (cm):</label>
+      <input type="number" id="imc-altura" min="0" step="any">
+
+      <button onclick="calcularIMC()">Calcular IMC</button>
+      <div class="resultado" id="imc-resultado"></div>
+    </section>
+
+    <section id="tmb">
+      <h2>Calculadora de Taxa Metabólica Basal</h2>
+      <label for="tmb-sexo">Sexo:</label>
+      <select id="tmb-sexo">
+        <option value="masculino">Masculino</option>
+        <option value="feminino">Feminino</option>
+      </select>
+
+      <label for="tmb-peso">Peso (kg):</label>
+      <input type="number" id="tmb-peso" min="0" step="any">
+
+      <label for="tmb-altura">Altura (cm):</label>
+      <input type="number" id="tmb-altura" min="0" step="any">
+
+      <label for="tmb-idade">Idade (anos):</label>
+      <input type="number" id="tmb-idade" min="0">
+
+      <button onclick="calcularTMB()">Calcular TMB</button>
+      <div class="resultado" id="tmb-resultado"></div>
+    </section>
+
+    <section id="salario">
+      <h2>Calculadora de Salário Líquido</h2>
+      <label for="sal-bruto">Salário bruto (R$):</label>
+      <input type="number" id="sal-bruto" min="0" step="any">
+
+      <label for="sal-dependentes">Número de dependentes:</label>
+      <input type="number" id="sal-dependentes" min="0">
+
+      <button onclick="calcularSalario()">Calcular salário líquido</button>
+      <div class="resultado" id="sal-resultado"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Trabalho de Front-End - HTML, CSS e JavaScript</p>
+    <p>Desenvolvido por: Christopher Nava Gobbato</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
